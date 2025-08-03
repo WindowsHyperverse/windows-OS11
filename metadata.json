@@ -1,0 +1,6 @@
+{
+  "name": "Windows OS",
+  "description": "A fully functional Windows OS simulation built with React and Tailwind CSS. Features draggable and resizable windows, a start menu, taskbar, and several mock applications.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
